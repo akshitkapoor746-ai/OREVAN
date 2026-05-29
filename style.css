@@ -390,3 +390,127 @@ body {
   }
 
 }
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+
+  .header {
+    height: 68px;
+  }
+
+  .header-inner {
+    padding: 0 24px;
+    height: 68px;
+  }
+
+  .brand-name {
+    font-size: 1.5rem;
+    letter-spacing: 0.08em;
+  }
+
+  /* HERO */
+
+  .hero-section {
+    height: 100svh;
+  }
+
+  .hero-video {
+    padding-top: 68px;
+  }
+
+  .hero-content {
+    left: 6%;
+    bottom: 8%;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+    line-height: 0.95;
+  }
+
+  .hero-content p {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+  }
+
+  /* COLLECTION */
+
+  .collection-section {
+    padding: 110px 6%;
+  }
+
+  .section-heading {
+    margin-bottom: 60px;
+  }
+
+  .section-heading h2 {
+    font-size: 2.2rem;
+  }
+
+  .collection-grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .collection-card img {
+    aspect-ratio: 4 / 5;
+  }
+
+  .card-content h3 {
+    font-size: 1.5rem;
+  }
+
+  /* EDITORIAL */
+
+  .editorial-section img {
+    height: 70vh;
+  }
+
+  /* PHILOSOPHY */
+
+  .philosophy-section {
+    padding: 120px 6%;
+    min-height: auto;
+  }
+
+  .philosophy-heading {
+    font-size: 4.5rem;
+    line-height: 0.9;
+    margin-bottom: 50px;
+  }
+
+  .philosophy-text {
+    margin-left: 0;
+  }
+
+  .philosophy-text p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+  }
+
+  /* FOOTER */
+
+  .footer {
+    padding: 70px 6%;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+  }
+
+  .footer-brand {
+    font-size: 2rem;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+}
